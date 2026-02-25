@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коллекция фильмов</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 2rem;
+        }
+        .user-menu a {
+            margin-left: 1rem;
+            text-decoration: none;
+            color: #28a745;
+        }
+        .movies{
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+        }
+        .movie-card{
+            display: flex;
+            max-width: 250px;
+        }
+        .gr{
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Коллекция фильмов и сериалов</h1>
+            <div class="auth-links">
+                <a href="#" id="login-link">Вход</a>
+                <a href="#" id="register-link">Регистрация</a>
+            </div>
+            <div class="user-menu" style="display: none;">
+                <span ></span>
+                <a href="#">Избранное</a>
+                <a href="#">Рекомендации</a>
+                <a href="#" id="">Выход</a>
+            </div>
+        </header>
+        <section class="recommendations">
+            <h2 class="section-title">Рекомендации</h2>
+            <div class="movies">
+                <div class="movie-card">
+                    <img src="img/image copy 2.png" alt="Обложка" class="movie-poster">
+                    <div class="gr">
+                        <div class="">Название фильма</div>
+                        <div class="">Фильм</div>
+                        <div class="">20
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="img/image copy.png" alt="Обложка" class="movie-poster">
+                    <div class="gr">
+                        <div class="">Название фильма</div>
+                        <div class="">Фильм</div>
+                        <div class="">20
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="img/image copy 4.png" alt="Обложка" class="movie-poster">
+                    <div class="gr">
+                        <div class="">Название фильма</div>
+                        <div class="">Фильм</div>
+                        <div class="">20
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="img/image copy 3.png" alt="Обложка" class="movie-poster">
+                    <div class="gr">
+                        <div class="">Название фильма</div>
+                        <div class="">Фильм</div>
+                        <div class="">20
+                    </div>
+                </div>
+            </div>
+        </section>
+    <div class="container">
+</body>
